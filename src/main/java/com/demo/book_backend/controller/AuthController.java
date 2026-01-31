@@ -15,6 +15,9 @@ import com.demo.book_backend.dto.LoginRequest;
 import com.demo.book_backend.model.Users;
 import com.demo.book_backend.repository.UserRepository;
 
+/**
+ * for authentication - login and register users
+ */
 @CrossOrigin(origins = "http://localhost:4200")
 @RestController
 @RequestMapping("/api/auth")

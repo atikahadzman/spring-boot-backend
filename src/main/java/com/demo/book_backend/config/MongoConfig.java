@@ -11,6 +11,16 @@ import org.springframework.data.mongodb.core.convert.MappingMongoConverter;
 import org.springframework.data.mongodb.core.convert.MongoCustomConversions;
 import org.springframework.data.mongodb.core.mapping.MongoMappingContext;
 
+
+/**
+ * Notes
+ * 
+ * This configuration customizes how Spring Data MongoDB:
+ *  - Maps Java objects to MongoDB documents
+ *  - Handles references (DBRef)
+ *  - Stores type metadata in MongoDB collections
+ * 
+ */
 @Configuration
 public class MongoConfig {
     @Bean

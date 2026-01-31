@@ -15,6 +15,9 @@ import org.springframework.web.bind.annotation.RestController;
 import com.demo.book_backend.model.ReadingProgress;
 import com.demo.book_backend.service.ReadingProgressService;
 
+/**
+ * for managing reading progress
+ */
 @CrossOrigin(origins = "http://localhost:4200")
 @RestController
 @RequestMapping("/api/readingprogress")

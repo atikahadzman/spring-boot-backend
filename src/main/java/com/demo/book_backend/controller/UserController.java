@@ -15,6 +15,9 @@ import org.springframework.web.bind.annotation.RestController;
 import com.demo.book_backend.model.Users;
 import com.demo.book_backend.service.UserService;
 
+/**
+ * for managing users
+ */
 @CrossOrigin(origins = "http://localhost:4200")
 @RestController
 @RequestMapping("/api/users")

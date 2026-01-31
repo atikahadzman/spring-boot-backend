@@ -16,8 +16,8 @@ public class Users
     private String email;
     private String phone;
     private String status;
-    private String book_id;
-    private long created_at;
+    private String bookId;
+    private long createdAt;
     private String password;
     private String username;
 

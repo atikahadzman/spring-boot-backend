@@ -21,6 +21,10 @@ import com.demo.book_backend.repository.BookRepository;
 import com.demo.book_backend.service.BookService;
 import com.demo.book_backend.service.FileStorageService;
 
+
+/**
+ * for managing books
+ */
 @RestController
 @RequestMapping("/api/books")
 @CrossOrigin(origins = "http://localhost:4200")

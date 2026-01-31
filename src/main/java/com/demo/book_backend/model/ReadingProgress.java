@@ -10,11 +10,11 @@ import lombok.Data;
 public class ReadingProgress {
     @Id
     private String id;
-    private String user_id;
-    private String book_id;
+    private String userId;
+    private String bookId;
     private String status;
-    private int current_page;
-    private Long started_at;
-    private Long last_read_at;
-    private Long completed_at;
+    private int currentPage;
+    private Long startedAt;
+    private Long lastReadAt;
+    private Long completedAt;
 }

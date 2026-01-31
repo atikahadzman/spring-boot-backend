@@ -7,6 +7,14 @@ import org.springframework.web.servlet.config.annotation.CorsRegistry;
 import org.springframework.web.servlet.config.annotation.ResourceHandlerRegistry;
 import org.springframework.web.servlet.config.annotation.WebMvcConfigurer;
 
+/**
+ * Notes
+ *
+ * This configuration class customizes Spring MVC to:
+ * Serve static files (PDFs, images, etc.) from the local file system
+ * Enable CORS so an Angular frontend (localhost:4200) can access backend APIs and uploaded files
+ * 
+ */
 @Configuration
 public class WebConfig implements WebMvcConfigurer {
     @Override
